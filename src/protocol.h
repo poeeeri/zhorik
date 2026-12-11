@@ -3,7 +3,7 @@
 #include <cstdint>
 #include <cstring>
 
-constexpr unsigned COLS = 37, PAGE_ROWS = 11, MAX_ROWS = 88;
+constexpr unsigned COLS = 37, PAGE_ROWS = 9, MAX_ROWS = 88;
 constexpr std::size_t BUF_SIZE = 8192;
 inline uint32_t utf8_glyph(const char*& p) {
     const uint8_t first = static_cast<uint8_t>(*p++);

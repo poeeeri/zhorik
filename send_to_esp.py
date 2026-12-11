@@ -5,7 +5,7 @@ import subprocess
 import textwrap
 import time
 
-COLS, PAGE_ROWS, MAX_ROWS = 37, 11, 88
+COLS, PAGE_ROWS, MAX_ROWS = 37, 9, 88
 PUNCT = str.maketrans({'–':'-', '—':'-', '«':'"', '»':'"', '“':'"', '”':'"', '’':"'", '…':'...'})
 
 def prepare(text):
